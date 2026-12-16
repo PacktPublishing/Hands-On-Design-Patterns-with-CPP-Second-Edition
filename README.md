@@ -51,6 +51,7 @@ We also provide a PDF file that has color images of the screenshots/diagrams use
 
 ## Errata
 * Page 64 (code example under 'Expressing exclusive ownership'): **DoWork()** _should be_ **Work()**
+* Page 464 Just after the section title “Compile-time adapters”, it is referring to the current chapter to talk about policies. It should read “Chapter 15, Policy-Based Design” instead of “Chapter 16…”.
 
 ### Related products
 * Template Metaprogramming with C++ [[Packt]](https://www.packtpub.com/product/template-metaprogramming-with-c/9781803243450?utm_source=github&utm_medium=repository&utm_campaign=) [[Amazon]](https://www.amazon.com/dp/1803243457)
